@@ -17,6 +17,7 @@
   <meta property="og:type" content="website">
 
   <!-- Fonts -->
+  <script>(function(){try{var t=localStorage.getItem('sa_theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
@@ -88,6 +89,7 @@
 <div class="sa-lang-switch" role="group" aria-label="Language" data-i18n-aria="lang_label">
   <button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="uz" aria-pressed="false">UZ</button><button type="button" data-lang="ru" aria-pressed="false">RU</button>
 </div>
+<button type="button" class="sa-theme-toggle" id="theme-toggle" aria-label="Dark / light mode" data-i18n-aria="theme_toggle" data-i18n-title="theme_toggle"><i class="bi bi-moon-stars-fill"></i><i class="bi bi-sun-fill"></i></button>
 <a href="#hero" class="sa-brand-badge" aria-label="Shohruh Abdurahmon">
   <img src="assets/img/logo-head.webp" alt="" width="271" height="360">
   <span>Shohruh Abdurahmon</span>
@@ -257,6 +259,7 @@
           <div class="resume-item">
             <h4>PDP School</h4>
             <h5 data-i18n="d_school">2026 – Present</h5>
+            <ul data-i18n-html="li_school"></ul>
           </div>
           <div class="resume-item">
             <h4>PDP Junior Academy</h4>
@@ -498,6 +501,13 @@
 <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 <script src="assets/js/main.js"></script>
 <script src="assets/js/i18n.js"></script>
+<script>
+document.getElementById('theme-toggle').addEventListener('click', function () {
+  var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', next);
+  try { localStorage.setItem('sa_theme', next); } catch (e) {}
+});
+</script>
 
 <script>
 /* ── Particle Canvas ── */

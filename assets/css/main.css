@@ -3841,3 +3841,37 @@ html[data-lang="ru"] #hero .sa-name-accent, html[data-lang="ru"] .sa-signature {
 #resume .resume-item ul { margin-bottom: 0; padding-left: 18px; }
 #resume .resume-item li { padding-bottom: 4px; }
 #resume .resume-item { padding-bottom: 18px; }
+
+/* Theme toggle button */
+.sa-theme-toggle {
+  width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; cursor: pointer;
+  background: rgba(24, 22, 27, .62); border: 1px solid rgba(246, 220, 196, .18); color: #f6dcc4;
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); box-shadow: 0 8px 28px rgba(0, 0, 0, .28);
+  font-size: 17px; transition: transform .3s, border-color .3s;
+}
+.sa-theme-toggle:hover { transform: rotate(-12deg); border-color: rgba(246, 220, 196, .45); }
+.sa-theme-toggle:focus-visible { outline: 2px solid #f6dcc4; outline-offset: 2px; }
+.sa-theme-toggle i { grid-area: 1 / 1; transition: opacity .3s, transform .3s; }
+.sa-theme-toggle .bi-sun-fill { opacity: 0; transform: scale(.5) rotate(-90deg); }
+html[data-theme="dark"] .sa-theme-toggle .bi-moon-stars-fill { opacity: 0; transform: scale(.5) rotate(90deg); }
+html[data-theme="dark"] .sa-theme-toggle .bi-sun-fill { opacity: 1; transform: none; }
+@media (max-width: 575px) { .sa-theme-toggle { width: 38px; height: 38px; font-size: 15px; } }
+
+/* Dark mode: the light sections turn charcoal, copper accents stay */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --background-color: #141113; --default-color: #e6ddd6; --heading-color: #fbf4ee;
+  --surface-color: #1f1a1c; --contrast-color: #ffffff;
+}
+html[data-theme="dark"] body { background: #141113; }
+html[data-theme="dark"] .light-background { --background-color: #191517; --surface-color: #231e20; }
+html[data-theme="dark"] .contact-form-card,
+html[data-theme="dark"] #contact .contact-form-card {
+  background: linear-gradient(180deg, #231e20 0%, #1b1719 100%) !important;
+  border-color: rgba(230, 178, 134, .16);
+  box-shadow: 0 20px 55px rgba(0, 0, 0, .35);
+}
+html[data-theme="dark"] .contact-form-card .form-control {
+  background: #161214; color: #f1e8e1; border-color: rgba(246, 220, 196, .14);
+}
+html[data-theme="dark"] .contact-form-card .form-control::placeholder { color: rgba(241, 232, 225, .42); }
