@@ -21,8 +21,8 @@
 :root { 
   --background-color: #ffffff; /* Background color for the entire website, including individual sections */
   --default-color: #272829; /* Default color used for the majority of the text content across the entire website */
-  --heading-color: #050d18; /* Color for headings, subheadings and title throughout the website */
-  --accent-color: #149ddd; /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
+  --heading-color: #110f0e; /* Color for headings, subheadings and title throughout the website */
+  --accent-color: #c3713d; /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
   --surface-color: #ffffff; /* The surface color is used as a background of boxed elements within sections, such as cards, icon boxes, or other elements that require a visual separation from the global background. */
   --contrast-color: #ffffff; /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
 }
@@ -31,8 +31,8 @@
 :root {
   --nav-color: #a8a9b4;  /* The default color of the main navmenu links */
   --nav-hover-color: #ffffff; /* Applied to main navmenu links when they are hovered over or active */
-  --nav-mobile-background-color: #040b14; /* Used as the background color for mobile navigation menu */
-  --nav-dropdown-background-color: #040b14; /* Used as the background color for dropdown items that appear when hovering over primary navigation items */
+  --nav-mobile-background-color: #110f0e; /* Used as the background color for mobile navigation menu */
+  --nav-dropdown-background-color: #110f0e; /* Used as the background color for dropdown items that appear when hovering over primary navigation items */
   --nav-dropdown-color: #a8a9b4; /* Used for navigation links of the dropdown items in the navigation menu. */
   --nav-dropdown-hover-color: #ffffff; /* Similar to --nav-hover-color, this color is applied to dropdown navigation links when they are hovered over. */
 }
@@ -40,15 +40,15 @@
 /* Color Presets - These classes override global colors when applied to any section or element, providing reuse of the sam color scheme. */
 
 .light-background {
-  --background-color: #f4fafd;
+  --background-color: #fcf9f5;
   --surface-color: #ffffff;
 }
 
 .dark-background {
-  --background-color: #040b14;
+  --background-color: #110f0e;
   --default-color: #ffffff;
   --heading-color: #ffffff;
-  --surface-color: #151f2b;
+  --surface-color: #231f1d;
   --contrast-color: #ffffff;
 }
 
@@ -102,7 +102,7 @@ h6 {
 .php-email-form .sent-message {
   display: none;
   color: #ffffff;
-  background: #059652;
+  background: #da8b4b;
   text-align: center;
   padding: 15px;
   margin-bottom: 24px;
@@ -1306,7 +1306,7 @@ section,
   background: var(--surface-color);
   border-radius: 12px;
   border: 1px solid color-mix(in srgb, var(--accent-color), transparent 86%);
-  box-shadow: 0 8px 24px rgba(5, 13, 24, .05);
+  box-shadow: 0 8px 24px rgba(17,15,14, .05);
 }
 
 .skill-card h4 {
@@ -1428,7 +1428,7 @@ section,
 .skill-card {
   padding: 14px 15px 13px;
   border-radius: 10px;
-  box-shadow: 0 6px 18px rgba(5, 13, 24, .045);
+  box-shadow: 0 6px 18px rgba(17,15,14, .045);
 }
 
 .skill-card h4 {
@@ -1455,7 +1455,7 @@ section,
   padding: 18px 20px 18px 24px;
   margin-bottom: 18px;
   border-left: 3px solid var(--accent-color);
-  box-shadow: 0 8px 22px rgba(5, 13, 24, .04);
+  box-shadow: 0 8px 22px rgba(17,15,14, .04);
 }
 
 .resume .resume-item::before {
@@ -1509,7 +1509,7 @@ section,
 
 .header .social-links a:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 22px rgba(20, 157, 221, 0.25);
+  box-shadow: 0 10px 22px rgba(195,113,61, 0.25);
 }
 
 .header .social-links .phone-tooltip {
@@ -1517,7 +1517,7 @@ section,
   left: 50%;
   bottom: calc(100% + 10px);
   transform: translateX(-50%) translateY(5px);
-  background: #111827;
+  background: #1f1b19;
   color: #fff;
   padding: 7px 10px;
   border-radius: 8px;
@@ -1539,7 +1539,7 @@ section,
   transform: translateX(-50%);
   border-width: 6px;
   border-style: solid;
-  border-color: #111827 transparent transparent transparent;
+  border-color: #1f1b19 transparent transparent transparent;
 }
 
 .header .social-links .copy-phone:hover .phone-tooltip,
@@ -1550,7 +1550,7 @@ section,
 }
 
 .header .social-links .copy-phone.copied .phone-tooltip {
-  color: #8ee6ff;
+  color: #e8c8b4;
 }
 
 .hero img {
@@ -1558,7 +1558,7 @@ section,
 }
 
 .hero:before {
-  background: linear-gradient(90deg, rgba(5, 13, 24, .82) 0%, rgba(5, 13, 24, .50) 42%, rgba(5, 13, 24, .62) 100%);
+  background: linear-gradient(90deg, rgba(17,15,14, .82) 0%, rgba(17,15,14, .50) 42%, rgba(17,15,14, .62) 100%);
 }
 
 .hero .container {
@@ -1592,7 +1592,7 @@ section,
   padding: 18px 20px;
   border-left: 0;
   border-radius: 18px;
-  background: rgba(5, 13, 24, .48);
+  background: rgba(17,15,14, .48);
   border: 1px solid rgba(255, 255, 255, .12);
   box-shadow: 0 18px 45px rgba(0, 0, 0, .24);
   backdrop-filter: blur(5px);
@@ -1616,7 +1616,7 @@ section,
 .contact-form-card {
   border-radius: 20px;
   border: 1px solid color-mix(in srgb, var(--accent-color), transparent 86%);
-  box-shadow: 0 20px 55px rgba(5, 13, 24, .08);
+  box-shadow: 0 20px 55px rgba(17,15,14, .08);
 }
 
 .contact-form-card {
@@ -1722,7 +1722,7 @@ section,
 
 @media (max-width: 768px) {
   .hero:before {
-    background: rgba(5, 13, 24, .70);
+    background: rgba(17,15,14, .70);
   }
 
   .hero-text-grid {
@@ -1745,7 +1745,7 @@ section,
 .hero-text-right-only .hero-summary {
   justify-self: end;
   max-width: 460px;
-  background: rgba(5, 13, 24, .58);
+  background: rgba(17,15,14, .58);
   border-left: 4px solid var(--accent-color);
 }
 
@@ -1770,7 +1770,7 @@ section,
 
 .portfolio .portfolio-content {
   border-radius: 12px;
-  box-shadow: 0 10px 28px rgba(5, 13, 24, .08);
+  box-shadow: 0 10px 28px rgba(17,15,14, .08);
   background: var(--surface-color);
 }
 
@@ -1841,7 +1841,7 @@ section,
   max-width: 470px;
   margin: 0;
   padding: 22px 24px;
-  background: rgba(5, 13, 24, .52);
+  background: rgba(17,15,14, .52);
   border-left: 4px solid var(--accent-color);
   border-radius: 18px;
 }
@@ -1964,16 +1964,16 @@ section,
   --heading-font: "Syne", sans-serif;
   --nav-font: "DM Sans", sans-serif;
   --sa-fira: "Fira Code", monospace;
-  --sa-accent: #149ddd;
-  --sa-accent2: #0fd4a0;
-  --sa-accent3: #f472b6;
-  --sa-grad: linear-gradient(135deg, #149ddd 0%, #0fd4a0 100%);
-  --sa-glow: rgba(20, 157, 221, 0.35);
+  --sa-accent: #c3713d;
+  --sa-accent2: #e6b286;
+  --sa-accent3: #e8c07a;
+  --sa-grad: linear-gradient(135deg, #c3713d 0%, #e6b286 100%);
+  --sa-glow: rgba(195,113,61, 0.35);
 }
 
 /* ── Smooth scrollbar ── */
 ::-webkit-scrollbar { width: 5px; }
-::-webkit-scrollbar-track { background: #040b14; }
+::-webkit-scrollbar-track { background: #110f0e; }
 ::-webkit-scrollbar-thumb { background: var(--sa-accent); border-radius: 3px; }
 
 /* ── Fira Code helper ── */
@@ -1983,9 +1983,9 @@ section,
    SIDEBAR / HEADER
 ════════════════════════════════════════ */
 .header {
-  background: rgba(4, 11, 20, 0.96) !important;
+  background: rgba(17,15,14, 0.96) !important;
   backdrop-filter: blur(20px);
-  border-right: 1px solid rgba(20,157,221,.12) !important;
+  border-right: 1px solid rgba(195,113,61,.12) !important;
   box-shadow: 4px 0 24px rgba(0,0,0,.4);
 }
 
@@ -2002,19 +2002,19 @@ section,
   position: relative;
   z-index: 2;
   width: 112px !important;
-  border: 3px solid #040b14 !important;
-  box-shadow: 0 0 0 3px var(--sa-accent), 0 8px 30px rgba(20,157,221,.35) !important;
+  border: 3px solid #110f0e !important;
+  box-shadow: 0 0 0 3px var(--sa-accent), 0 8px 30px rgba(195,113,61,.35) !important;
   transition: transform .4s, box-shadow .4s;
 }
 .sa-avatar-wrap img:hover {
   transform: scale(1.04);
-  box-shadow: 0 0 0 3px var(--sa-accent2), 0 12px 40px rgba(15,212,160,.4) !important;
+  box-shadow: 0 0 0 3px var(--sa-accent2), 0 12px 40px rgba(230,178,134,.4) !important;
 }
 .sa-avatar-ring {
   position: absolute;
   inset: 0;
   border-radius: 50%;
-  border: 2px dashed rgba(20,157,221,.35);
+  border: 2px dashed rgba(195,113,61,.35);
   animation: sa-spin 14s linear infinite;
   pointer-events: none;
   z-index: 1;
@@ -2037,12 +2037,12 @@ section,
   width: 7px; height: 7px;
   border-radius: 50%;
   background: var(--sa-accent2);
-  box-shadow: 0 0 0 3px rgba(15,212,160,.2);
+  box-shadow: 0 0 0 3px rgba(230,178,134,.2);
   animation: sa-pulse 2s ease-in-out infinite;
 }
 @keyframes sa-pulse {
-  0%,100% { box-shadow: 0 0 0 3px rgba(15,212,160,.2); }
-  50%      { box-shadow: 0 0 0 7px rgba(15,212,160,.0); }
+  0%,100% { box-shadow: 0 0 0 3px rgba(230,178,134,.2); }
+  50%      { box-shadow: 0 0 0 7px rgba(230,178,134,.0); }
 }
 
 /* Nav links */
@@ -2055,8 +2055,8 @@ section,
   margin-bottom: 2px;
 }
 .navmenu a:hover, .navmenu .active, .navmenu .active:focus {
-  background: rgba(20,157,221,.1) !important;
-  border-color: rgba(20,157,221,.22) !important;
+  background: rgba(195,113,61,.1) !important;
+  border-color: rgba(195,113,61,.22) !important;
   color: #fff !important;
   padding-left: 18px !important;
 }
@@ -2081,7 +2081,7 @@ section,
   border: 1px solid rgba(255,255,255,.07);
 }
 .sa-info-chip i { font-size: 10px; }
-.sa-available { color: var(--sa-accent2) !important; border-color: rgba(15,212,160,.18) !important; }
+.sa-available { color: var(--sa-accent2) !important; border-color: rgba(230,178,134,.18) !important; }
 .sa-available i { color: var(--sa-accent2); }
 
 /* Social links */
@@ -2112,7 +2112,7 @@ section,
   opacity: .85;
 }
 .section-title h2 {
-  background: linear-gradient(135deg, var(--heading-color) 0%, color-mix(in srgb,var(--heading-color),#149ddd 35%) 100%);
+  background: linear-gradient(135deg, var(--heading-color) 0%, color-mix(in srgb,var(--heading-color),#c3713d 35%) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -2122,10 +2122,10 @@ section,
    HERO
 ════════════════════════════════════════ */
 .hero {
-  background: #040b14;
+  background: #110f0e;
 }
 .hero:before {
-  background: linear-gradient(110deg, rgba(4,11,20,.88) 0%, rgba(4,11,20,.52) 55%, rgba(4,11,20,.72) 100%) !important;
+  background: linear-gradient(110deg, rgba(17,15,14,.88) 0%, rgba(17,15,14,.52) 55%, rgba(17,15,14,.72) 100%) !important;
 }
 
 /* Greeting line */
@@ -2236,7 +2236,7 @@ section,
 
 /* Hero right card */
 .sa-hero-card {
-  background: rgba(4,11,20,.58) !important;
+  background: rgba(17,15,14,.58) !important;
   border: 1px solid rgba(255,255,255,.12) !important;
   border-left: 4px solid var(--sa-accent) !important;
   border-radius: 18px !important;
@@ -2246,7 +2246,7 @@ section,
   transition: box-shadow .4s, transform .4s;
 }
 .sa-hero-card:hover {
-  box-shadow: 0 24px 60px rgba(0,0,0,.4), 0 0 0 1px rgba(20,157,221,.2);
+  box-shadow: 0 24px 60px rgba(0,0,0,.4), 0 0 0 1px rgba(195,113,61,.2);
 }
 .sa-card-label {
   font-size: 11px;
@@ -2269,9 +2269,9 @@ section,
   font-size: 11px;
   padding: 4px 10px;
   border-radius: 6px;
-  background: rgba(20,157,221,.12);
+  background: rgba(195,113,61,.12);
   color: var(--sa-accent);
-  border: 1px solid rgba(20,157,221,.22);
+  border: 1px solid rgba(195,113,61,.22);
 }
 
 /* ════════════════════════════════════════
@@ -2281,7 +2281,7 @@ section,
   position: relative;
   overflow: hidden;
   transition: all .35s !important;
-  border: 1px solid rgba(20,157,221,.14) !important;
+  border: 1px solid rgba(195,113,61,.14) !important;
 }
 .sa-skill-card::before {
   content: '';
@@ -2293,15 +2293,15 @@ section,
 }
 .sa-skill-card:hover {
   transform: translateY(-5px) !important;
-  box-shadow: 0 16px 40px rgba(0,0,0,.15), 0 0 0 1px rgba(20,157,221,.25) !important;
+  box-shadow: 0 16px 40px rgba(0,0,0,.15), 0 0 0 1px rgba(195,113,61,.25) !important;
 }
 .sa-skill-card:hover::before { transform: scaleX(1); }
 
 .sa-skill-icon {
   width: 40px; height: 40px;
   border-radius: 10px;
-  background: rgba(20,157,221,.1);
-  border: 1px solid rgba(20,157,221,.2);
+  background: rgba(195,113,61,.1);
+  border: 1px solid rgba(195,113,61,.2);
   display: flex; align-items: center; justify-content: center;
   color: var(--sa-accent);
   font-size: 1.1rem;
@@ -2355,7 +2355,7 @@ section,
   font-family: var(--sa-fira) !important;
   font-size: 12px !important;
   color: var(--sa-accent) !important;
-  background: rgba(20,157,221,.1) !important;
+  background: rgba(195,113,61,.1) !important;
   border-radius: 6px !important;
   font-weight: 500 !important;
 }
@@ -2366,14 +2366,14 @@ section,
 .sa-project-card {
   border-radius: 14px !important;
   overflow: hidden;
-  border: 1px solid rgba(20,157,221,.1) !important;
-  box-shadow: 0 8px 24px rgba(5,13,24,.07) !important;
+  border: 1px solid rgba(195,113,61,.1) !important;
+  box-shadow: 0 8px 24px rgba(17,15,14,.07) !important;
   transition: all .35s !important;
 }
 .sa-project-card:hover {
   transform: translateY(-6px) !important;
-  border-color: rgba(20,157,221,.3) !important;
-  box-shadow: 0 20px 50px rgba(5,13,24,.18) !important;
+  border-color: rgba(195,113,61,.3) !important;
+  box-shadow: 0 20px 50px rgba(17,15,14,.18) !important;
 }
 .sa-project-card img {
   transition: transform .5s !important;
@@ -2383,7 +2383,7 @@ section,
 }
 .portfolio .portfolio-content .portfolio-info {
   border-radius: 14px;
-  background: rgba(4,11,20,.82) !important;
+  background: rgba(17,15,14,.82) !important;
   backdrop-filter: blur(4px);
 }
 .portfolio .portfolio-content .portfolio-info h4 {
@@ -2415,7 +2415,7 @@ section,
   font-family: var(--heading-font) !important;
   font-size: 2rem !important;
   font-weight: 800 !important;
-  background: linear-gradient(135deg, var(--heading-color) 0%, #149ddd 100%);
+  background: linear-gradient(135deg, var(--heading-color) 0%, #c3713d 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -2483,7 +2483,7 @@ section,
    PRELOADER — branded
 ════════════════════════════════════════ */
 #preloader {
-  background: #040b14 !important;
+  background: #110f0e !important;
 }
 #preloader:before {
   border-color: var(--sa-accent) transparent var(--sa-accent2) transparent !important;
@@ -2725,7 +2725,7 @@ section,
   position: absolute;
   bottom: 0; left: 0;
   height: 1px;
-  background: linear-gradient(90deg, rgba(20,157,221,.35), transparent);
+  background: linear-gradient(90deg, rgba(195,113,61,.35), transparent);
   animation: sa-bar-grow .6s ease forwards;
   animation-delay: calc(0.3s + var(--i) * 0.12s);
 }
@@ -2738,7 +2738,7 @@ section,
   animation: sa-icon-pop .4s ease forwards;
   animation-delay: calc(0.1s + var(--i) * 0.12s);
   opacity: 0;
-  filter: drop-shadow(0 0 6px rgba(20,157,221,.4));
+  filter: drop-shadow(0 0 6px rgba(195,113,61,.4));
 }
 
 .sa-about-text {
@@ -2854,7 +2854,7 @@ section,
 
   /* Hero image darker overlay on mobile */
   .hero:before {
-    background: rgba(4, 11, 20, 0.78) !important;
+    background: rgba(17,15,14, 0.78) !important;
   }
 }
 
@@ -3080,15 +3080,15 @@ section,
     border-radius: 10px !important;
     background: var(--sa-accent) !important;
     color: #fff !important;
-    box-shadow: 0 4px 16px rgba(20, 157, 221, 0.45) !important;
+    box-shadow: 0 4px 16px rgba(195,113,61, 0.45) !important;
     transition: all 0.25s !important;
   }
 
   /* Sidebar ochiq bo'lganda X ikonka, button o'ngga siljiydi */
   .header.header-show .header-toggle {
     left: 238px !important;
-    background: rgba(20, 157, 221, 0.25) !important;
-    border: 1px solid rgba(20, 157, 221, 0.4) !important;
+    background: rgba(195,113,61, 0.25) !important;
+    border: 1px solid rgba(195,113,61, 0.4) !important;
   }
 
   /* Hero va barcha sectionlar top padding — toggle button ustiga chiqmasin */
@@ -3512,7 +3512,7 @@ section,
 
 #hero.hero::before,
 .hero::before {
-  background: rgba(4, 11, 20, 0.42) !important;
+  background: rgba(17,15,14, 0.42) !important;
 }
 
 /* Mobileda juda qorong'i ko'rinmasin */
@@ -3524,7 +3524,7 @@ section,
 
   #hero.hero::before,
   .hero::before {
-    background: rgba(4, 11, 20, 0.50) !important;
+    background: rgba(17,15,14, 0.50) !important;
   }
 }
 
@@ -3541,7 +3541,7 @@ section,
     overflow-x: hidden !important;
     z-index: 9998 !important;
     padding-bottom: 28px !important;
-    border-right: 1px solid rgba(20,157,221,.45) !important;
+    border-right: 1px solid rgba(195,113,61,.45) !important;
   }
 
   .header.header-show {
@@ -3562,16 +3562,16 @@ section,
     align-items: center !important;
     justify-content: center !important;
     z-index: 10001 !important;
-    background: linear-gradient(135deg, #00d4ff, #00c9a7) !important;
+    background: linear-gradient(135deg, #c67848, #e2a471) !important;
     color: #ffffff !important;
     border: 1px solid rgba(255,255,255,.26) !important;
-    box-shadow: 0 12px 30px rgba(0, 212, 255, .25) !important;
+    box-shadow: 0 12px 30px rgba(198,120,72, .25) !important;
     border-radius: 999px !important;
   }
 
   .header.header-show .header-toggle {
     left: min(calc(88vw - 58px), 262px) !important;
-    background: rgba(20, 157, 221, 0.35) !important;
+    background: rgba(195,113,61, 0.35) !important;
     backdrop-filter: blur(10px) !important;
   }
 
@@ -3583,7 +3583,7 @@ section,
     content: "";
     position: fixed;
     inset: 0;
-    background: rgba(3, 8, 16, .58);
+    background: rgba(17,15,14, .58);
     backdrop-filter: blur(3px);
     z-index: 9997;
   }
@@ -3646,7 +3646,7 @@ section,
 
   #hero.hero::before,
   .hero::before {
-    background: rgba(4, 11, 20, 0.62) !important;
+    background: rgba(17,15,14, 0.62) !important;
   }
 }
 
@@ -3659,7 +3659,7 @@ section,
 
   #hero.hero::before,
   .hero::before {
-    background: rgba(4, 11, 20, 0.50) !important;
+    background: rgba(17,15,14, 0.50) !important;
   }
 }
 
@@ -3682,9 +3682,9 @@ section,
     z-index: 10050 !important;
     border: 1px solid rgba(255, 255, 255, .25) !important;
     border-radius: 999px !important;
-    background: linear-gradient(135deg, #00d4ff, #00c9a7) !important;
+    background: linear-gradient(135deg, #c67848, #e2a471) !important;
     color: #fff !important;
-    box-shadow: 0 12px 28px rgba(0, 212, 255, .28) !important;
+    box-shadow: 0 12px 28px rgba(198,120,72, .28) !important;
     cursor: pointer !important;
     line-height: 1 !important;
   }
@@ -3696,7 +3696,7 @@ section,
 
   body.sidebar-open .mobile-menu-toggle {
     left: min(calc(88vw - 58px), 266px) !important;
-    background: rgba(20, 157, 221, .38) !important;
+    background: rgba(195,113,61, .38) !important;
     backdrop-filter: blur(10px) !important;
   }
 
@@ -3727,7 +3727,7 @@ section,
     content: "";
     position: fixed;
     inset: 0;
-    background: rgba(3, 8, 16, .58);
+    background: rgba(17,15,14, .58);
     backdrop-filter: blur(3px);
     z-index: 9999;
   }
@@ -3741,4 +3741,25 @@ section,
   body.sidebar-open .mobile-menu-toggle {
     left: calc(86vw - 56px) !important;
   }
+}
+
+/* ── Brand: Shohruh Abdurahmon logo ── */
+.header .profile-img img.sa-logo-head {
+  width: 132px !important; height: auto !important; margin: 10px auto 4px;
+  border: 0 !important; border-radius: 0 !important; box-shadow: none !important;
+  filter: drop-shadow(0 6px 22px rgba(255, 214, 180, .22));
+  transition: transform .4s;
+}
+.header .profile-img img.sa-logo-head:hover { transform: scale(1.04); }
+.header .sitename.sa-signature {
+  font-family: "Marck Script", cursive !important; font-weight: 400 !important;
+  font-size: 2.1rem !important; line-height: 1.15 !important; letter-spacing: 0 !important;
+  text-transform: none !important; padding: 0 .12em; text-align: center; width: 100%;
+  background: linear-gradient(90deg, #f6dcc4, #de966c);
+  -webkit-background-clip: text; background-clip: text;
+  color: transparent !important; -webkit-text-fill-color: transparent;
+}
+@media (max-width: 420px) {
+  .header .profile-img img.sa-logo-head { width: 104px !important; height: auto !important; }
+  .header .sitename.sa-signature { font-size: 1.85rem !important; }
 }
