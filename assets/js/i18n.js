@@ -10,7 +10,7 @@
 
   var T = {
     en: {
-      li_school: "<li>Working as a Python backend developer and mentor.</li><li>Teaching students Django and REST APIs through real projects.</li>",
+      li_school: "<li>Teaching Python to students.</li><li>Creating Python learning content as a content maker.</li>",
       theme_toggle: "Dark / light mode",
       page_title: "Shohruh Abdurahmon — Python Backend Developer",
       page_desc: "Python Backend Developer, Django, FastAPI, REST API",
@@ -56,7 +56,7 @@
     },
 
     uz: {
-      li_school: "<li>Python backend dasturchi va mentor sifatida ishlayman.</li><li>O‘quvchilarga Django va REST API’ni amaliy loyihalar orqali o‘rgataman.</li>",
+      li_school: "<li>O‘quvchilarga Python bo‘yicha dars beraman.</li><li>Python bo‘yicha kontent maker sifatida o‘quv materiallari tayyorlayman.</li>",
       theme_toggle: "Tungi / kunduzgi rejim",
       page_title: "Shohruh Abdurahmon — Python backend dasturchi",
       page_desc: "Python backend dasturchi: Django, FastAPI, REST API",
@@ -102,7 +102,7 @@
     },
 
     ru: {
-      li_school: "<li>Работаю Python backend-разработчиком и ментором.</li><li>Обучаю студентов Django и REST API на практических проектах.</li>",
+      li_school: "<li>Преподаю Python студентам.</li><li>Создаю учебный контент по Python как контент-мейкер.</li>",
       theme_toggle: "Тёмная / светлая тема",
       page_title: "Shohruh Abdurahmon — Python backend-разработчик",
       page_desc: "Python backend-разработчик: Django, FastAPI, REST API",
