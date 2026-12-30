@@ -2125,7 +2125,7 @@ section,
   background: #110f0e;
 }
 .hero:before {
-  background: linear-gradient(110deg, rgba(17,15,14,.88) 0%, rgba(17,15,14,.52) 55%, rgba(17,15,14,.72) 100%) !important;
+  background: linear-gradient(100deg, rgba(17,15,14,.80) 0%, rgba(17,15,14,.42) 38%, rgba(17,15,14,.08) 62%, rgba(17,15,14,.30) 100%) !important;
 }
 
 /* Greeting line */
@@ -3875,3 +3875,14 @@ html[data-theme="dark"] .contact-form-card .form-control {
   background: #161214; color: #f1e8e1; border-color: rgba(246, 220, 196, .14);
 }
 html[data-theme="dark"] .contact-form-card .form-control::placeholder { color: rgba(241, 232, 225, .42); }
+
+/* Hero photo: clearer and brighter (wins over the older overrides above) */
+html body #hero.hero > img { filter: brightness(1.08) contrast(1.06) saturate(1.1) !important; }
+html body #hero.hero::before {
+  background: linear-gradient(100deg, rgba(17,15,14,.78) 0%, rgba(17,15,14,.40) 38%, rgba(17,15,14,.06) 62%, rgba(17,15,14,.28) 100%) !important;
+}
+@media (max-width: 991px) {
+  html body #hero.hero::before {
+    background: linear-gradient(180deg, rgba(17,15,14,.50) 0%, rgba(17,15,14,.34) 40%, rgba(17,15,14,.80) 100%) !important;
+  }
+}
