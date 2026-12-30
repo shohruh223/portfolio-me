@@ -3776,22 +3776,22 @@ section,
 .sa-brand-badge {
   position: absolute; top: 22px; right: 26px; z-index: 50;
   display: flex; align-items: center; gap: 10px;
-  padding: 6px 18px 6px 8px; border-radius: 999px;
+  padding: 4px 22px 4px 12px; border-radius: 999px;
   background: rgba(24, 22, 27, .62); border: 1px solid rgba(246, 220, 196, .18);
   backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
   box-shadow: 0 8px 28px rgba(0, 0, 0, .28); text-decoration: none;
   transition: transform .3s, border-color .3s;
 }
 .sa-brand-badge:hover { transform: translateY(-2px); border-color: rgba(246, 220, 196, .4); }
-.sa-brand-badge img { width: 34px; height: auto; filter: drop-shadow(0 2px 6px rgba(255, 214, 180, .25)); }
+.sa-brand-badge img { width: 56px; margin: -10px 0 -4px; height: auto; filter: drop-shadow(0 2px 6px rgba(255, 214, 180, .25)); }
 .sa-brand-badge span {
-  font-family: "Marck Script", cursive; font-size: 1.35rem; line-height: 1; white-space: nowrap;
+  font-family: "Marck Script", cursive; font-size: 1.5rem; line-height: 1; white-space: nowrap;
   background: linear-gradient(90deg, #f6dcc4, #de966c);
   -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
 }
 @media (max-width: 1199px) {
-  .sa-brand-badge { top: 16px; right: 16px; padding: 5px 14px 5px 6px; }
-  .sa-brand-badge img { width: 30px; }
-  .sa-brand-badge span { font-size: 1.15rem; }
+  .sa-brand-badge { top: 18px; right: 16px; padding: 3px 16px 3px 10px; gap: 8px; }
+  .sa-brand-badge img { width: 44px; margin: -8px 0 -3px; }
+  .sa-brand-badge span { font-size: 1.2rem; }
 }
-@media (max-width: 380px) { .sa-brand-badge span { display: none; } .sa-brand-badge { padding: 5px; } }
+@media (max-width: 380px) { .sa-brand-badge span { display: none; } .sa-brand-badge { padding: 3px 8px; } }
