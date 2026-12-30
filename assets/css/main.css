@@ -3773,8 +3773,11 @@ section,
 }
 
 /* Top-right logo badge */
-.sa-brand-badge {
+.sa-top-right {
   position: absolute; top: 22px; right: 26px; z-index: 50;
+  display: flex; align-items: center; gap: 12px;
+}
+.sa-brand-badge {
   display: flex; align-items: center; gap: 10px;
   padding: 4px 22px 4px 12px; border-radius: 999px;
   background: rgba(24, 22, 27, .62); border: 1px solid rgba(246, 220, 196, .18);
@@ -3790,8 +3793,51 @@ section,
   -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
 }
 @media (max-width: 1199px) {
-  .sa-brand-badge { top: 18px; right: 16px; padding: 3px 16px 3px 10px; gap: 8px; }
+  .sa-top-right { top: 18px; right: 16px; gap: 8px; }
+  .sa-brand-badge { padding: 3px 16px 3px 10px; gap: 8px; }
   .sa-brand-badge img { width: 44px; margin: -8px 0 -3px; }
   .sa-brand-badge span { font-size: 1.2rem; }
 }
 @media (max-width: 380px) { .sa-brand-badge span { display: none; } .sa-brand-badge { padding: 3px 8px; } }
+
+/* Language switcher (EN / UZ / RU) */
+.sa-lang-switch {
+  display: flex; padding: 4px; gap: 2px; border-radius: 999px;
+  background: rgba(24, 22, 27, .62); border: 1px solid rgba(246, 220, 196, .18);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, .28);
+}
+.sa-lang-switch button {
+  min-width: 40px; height: 34px; padding: 0 10px; border: 0; border-radius: 999px;
+  background: transparent; color: rgba(246, 220, 196, .75);
+  font: 600 12px/1 var(--sa-fira); letter-spacing: .06em; cursor: pointer;
+  transition: background .25s, color .25s;
+}
+.sa-lang-switch button:hover { color: #fff; }
+.sa-lang-switch button[aria-pressed="true"] { background: linear-gradient(135deg, #e6b286, #c3713d); color: #1a1412; }
+.sa-lang-switch button:focus-visible { outline: 2px solid #f6dcc4; outline-offset: 2px; }
+@media (max-width: 575px) {
+  .sa-brand-badge span { display: none; }
+  .sa-brand-badge { padding: 3px 8px; }
+  .sa-lang-switch button { min-width: 36px; height: 32px; padding: 0 8px; }
+}
+
+/* Russian: Syne and DM Sans have no Cyrillic, use close Cyrillic-capable fonts */
+html[data-lang="ru"] {
+  --heading-font: "Unbounded", "Syne", sans-serif;
+  --default-font: "Manrope", "DM Sans", system-ui, sans-serif;
+  --nav-font: "Manrope", "DM Sans", sans-serif;
+}
+html[data-lang="ru"] body { font-family: var(--default-font); }
+html[data-lang="ru"] h1, html[data-lang="ru"] h2, html[data-lang="ru"] h3,
+html[data-lang="ru"] h4, html[data-lang="ru"] h5, html[data-lang="ru"] h6 { font-family: var(--heading-font); }
+html[data-lang="ru"] #hero .sa-name-accent, html[data-lang="ru"] .sa-signature { font-family: "Marck Script", cursive !important; }
+
+/* Resume: compact, easier to scan */
+#resume .resume-title { font-size: 16px; margin-bottom: 14px; }
+#resume .resume-item h4 { font-size: 15px; margin-bottom: 6px; }
+#resume .resume-item h5 { font-size: 12px; padding: 4px 12px; margin-bottom: 8px; }
+#resume .resume-item p, #resume .resume-item li { font-size: 14.5px; line-height: 1.55; }
+#resume .resume-item ul { margin-bottom: 0; padding-left: 18px; }
+#resume .resume-item li { padding-bottom: 4px; }
+#resume .resume-item { padding-bottom: 18px; }
