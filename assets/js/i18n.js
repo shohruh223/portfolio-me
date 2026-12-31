@@ -10,6 +10,7 @@
 
   var T = {
     en: {
+      pj_katta: "School website · HTML · CSS · JS",
       c_cv_sub: "PDF · 1 page",
       c_phone: "Phone",
       c_email: "Email",
@@ -48,7 +49,7 @@
       li_free: "<li>Built REST APIs and Telegram bots for small and mid-size projects (Django, Flask, FastAPI).</li><li>Projects: MyShop, Kanban, Polo.</li>",
       li_lang: "<li>🇬🇧 English — Intermediate</li><li>🇺🇿 Uzbek — Native</li>",
       pj_tag: "// projects", pj_h: "My Projects", pj_p: "Selected work I've built and contributed to.",
-      pj_pdp: "Education Platform · Responsive UI", visit: "Visit Site",
+      pj_pdp: "IT school website · Django · PostgreSQL", visit: "Visit Site",
       ct_tag: "// get in touch", ct_h: "Let's work together",
       ct_p: "Write to me on Telegram — it's the fastest way to reach me.",
       ct_phone: "Phone number", ct_email: "Email", ct_subject: "Subject", ct_msg: "Message",
@@ -60,6 +61,7 @@
     },
 
     uz: {
+      pj_katta: "Maktab sayti · HTML · CSS · JS",
       c_cv_sub: "PDF · 1 sahifa",
       c_phone: "Telefon",
       c_email: "Email",
@@ -98,7 +100,7 @@
       li_free: "<li>Kichik va o‘rta loyihalar uchun REST API va Telegram botlar yaratdim (Django, Flask, FastAPI).</li><li>Loyihalar: MyShop, Kanban, Polo.</li>",
       li_lang: "<li>🇬🇧 Ingliz tili — o‘rta daraja</li><li>🇺🇿 O‘zbek tili — ona tili</li>",
       pj_tag: "// loyihalar", pj_h: "Mening loyihalarim", pj_p: "Men yaratgan va ishtirok etgan tanlangan loyihalar.",
-      pj_pdp: "Ta’lim platformasi · Moslashuvchan UI", visit: "Saytni ochish",
+      pj_pdp: "IT maktab sayti · Django · PostgreSQL", visit: "Saytni ochish",
       ct_tag: "// bog‘laning", ct_h: "Birga ishlaylik",
       ct_p: "Telegram’da yozing — bu men bilan bog‘lanishning eng tez yo‘li.",
       ct_phone: "Telefon raqami", ct_email: "Email", ct_subject: "Mavzu", ct_msg: "Xabar",
@@ -110,6 +112,7 @@
     },
 
     ru: {
+      pj_katta: "Сайт школы · HTML · CSS · JS",
       c_cv_sub: "PDF · 1 страница",
       c_phone: "Телефон",
       c_email: "Email",
@@ -148,7 +151,7 @@
       li_free: "<li>Создавал REST API и Telegram-ботов для малых и средних проектов (Django, Flask, FastAPI).</li><li>Проекты: MyShop, Kanban, Polo.</li>",
       li_lang: "<li>🇬🇧 Английский — средний уровень</li><li>🇺🇿 Узбекский — родной</li>",
       pj_tag: "// проекты", pj_h: "Мои проекты", pj_p: "Избранные проекты, которые я создал или в которых участвовал.",
-      pj_pdp: "Образовательная платформа · Адаптивный UI", visit: "Открыть сайт",
+      pj_pdp: "Сайт IT-школы · Django · PostgreSQL", visit: "Открыть сайт",
       ct_tag: "// связаться", ct_h: "Давайте работать вместе",
       ct_p: "Пишите в Telegram — так быстрее всего со мной связаться.",
       ct_phone: "Номер телефона", ct_email: "Email", ct_subject: "Тема", ct_msg: "Сообщение",
