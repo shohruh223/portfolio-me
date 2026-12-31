@@ -10,6 +10,9 @@
 
   var T = {
     en: {
+      c_cv_sub: "PDF · 1 page",
+      c_phone: "Phone",
+      c_email: "Email",
       cta_cv: "Download CV",
       li_school: "<li>Teaching Python to students.</li><li>Creating Python learning content as a content maker.</li>",
       theme_toggle: "Dark / light mode",
@@ -17,7 +20,7 @@
       page_desc: "Python Backend Developer, Django, FastAPI, REST API",
       nav_home: "Home", nav_skills: "Skills", nav_resume: "Resume", nav_projects: "Projects", nav_contact: "Contact",
       role: "// Python Backend Dev",
-      loc: "Tashkent, UZ", open: "Open to work",
+      loc: "Tashkent, UZ", open: "Open to collaboration",
       menu_open: "Open menu", lang_label: "Language",
       hello: "Hello, world! 👋",
       typed: ["Python Backend Developer", "Data Analysis Specialist", "Backend Mentor", "API Architect"],
@@ -46,17 +49,20 @@
       li_lang: "<li>🇬🇧 English — Intermediate</li><li>🇺🇿 Uzbek — Native</li>",
       pj_tag: "// projects", pj_h: "My Projects", pj_p: "Selected work I've built and contributed to.",
       pj_pdp: "Education Platform · Responsive UI", visit: "Visit Site",
-      ct_tag: "// get in touch", ct_h: "Send a Message",
-      ct_p: "Fill in the form and I will get back to you as soon as possible.",
+      ct_tag: "// get in touch", ct_h: "Let's work together",
+      ct_p: "Write to me on Telegram — it's the fastest way to reach me.",
       ct_phone: "Phone number", ct_email: "Email", ct_subject: "Subject", ct_msg: "Message",
       ph_subject: "Project / collaboration / question", ph_msg: "Write your message...",
       ct_send: "Send Message", ct_sending: "Sending...",
       ct_ok: "Your message has been sent ✅",
       ct_err: "The message was not sent. Please try again later.",
-      footer: "Designed & built by <strong>Shohruh Abdurahmon</strong> · 2025"
+      footer: "Designed & built by <strong>Shohruh Abdurahmon</strong> · <span class=\"sa-year\">2026</span>"
     },
 
     uz: {
+      c_cv_sub: "PDF · 1 sahifa",
+      c_phone: "Telefon",
+      c_email: "Email",
       cta_cv: "CV yuklab olish",
       li_school: "<li>O‘quvchilarga Python bo‘yicha dars beraman.</li><li>Python bo‘yicha kontent maker sifatida o‘quv materiallari tayyorlayman.</li>",
       theme_toggle: "Tungi / kunduzgi rejim",
@@ -64,7 +70,7 @@
       page_desc: "Python backend dasturchi: Django, FastAPI, REST API",
       nav_home: "Bosh sahifa", nav_skills: "Ko‘nikmalar", nav_resume: "Rezyume", nav_projects: "Loyihalar", nav_contact: "Aloqa",
       role: "// Python backend dasturchi",
-      loc: "Toshkent, UZ", open: "Ish takliflariga ochiq",
+      loc: "Toshkent, UZ", open: "Hamkorlikka ochiq",
       menu_open: "Menyuni ochish", lang_label: "Til",
       hello: "Salom, dunyo! 👋",
       typed: ["Python backend dasturchi", "Ma’lumotlar tahlili mutaxassisi", "Backend mentori", "API arxitektori"],
@@ -93,17 +99,20 @@
       li_lang: "<li>🇬🇧 Ingliz tili — o‘rta daraja</li><li>🇺🇿 O‘zbek tili — ona tili</li>",
       pj_tag: "// loyihalar", pj_h: "Mening loyihalarim", pj_p: "Men yaratgan va ishtirok etgan tanlangan loyihalar.",
       pj_pdp: "Ta’lim platformasi · Moslashuvchan UI", visit: "Saytni ochish",
-      ct_tag: "// bog‘laning", ct_h: "Xabar yuborish",
-      ct_p: "Formani to‘ldiring — imkon qadar tez javob beraman.",
+      ct_tag: "// bog‘laning", ct_h: "Birga ishlaylik",
+      ct_p: "Telegram’da yozing — bu men bilan bog‘lanishning eng tez yo‘li.",
       ct_phone: "Telefon raqami", ct_email: "Email", ct_subject: "Mavzu", ct_msg: "Xabar",
       ph_subject: "Loyiha / hamkorlik / savol", ph_msg: "Xabaringizni yozing...",
       ct_send: "Xabar yuborish", ct_sending: "Yuborilmoqda...",
       ct_ok: "Xabaringiz yuborildi ✅",
       ct_err: "Xabar yuborilmadi. Iltimos, keyinroq urinib ko‘ring.",
-      footer: "Dizayn va ishlab chiqish: <strong>Shohruh Abdurahmon</strong> · 2025"
+      footer: "Dizayn va ishlab chiqish: <strong>Shohruh Abdurahmon</strong> · <span class=\"sa-year\">2026</span>"
     },
 
     ru: {
+      c_cv_sub: "PDF · 1 страница",
+      c_phone: "Телефон",
+      c_email: "Email",
       cta_cv: "Скачать CV",
       li_school: "<li>Преподаю Python студентам.</li><li>Создаю учебный контент по Python как контент-мейкер.</li>",
       theme_toggle: "Тёмная / светлая тема",
@@ -111,7 +120,7 @@
       page_desc: "Python backend-разработчик: Django, FastAPI, REST API",
       nav_home: "Главная", nav_skills: "Навыки", nav_resume: "Резюме", nav_projects: "Проекты", nav_contact: "Контакты",
       role: "// Python backend-разработчик",
-      loc: "Ташкент, UZ", open: "Открыт к предложениям",
+      loc: "Ташкент, UZ", open: "Открыт к сотрудничеству",
       menu_open: "Открыть меню", lang_label: "Язык",
       hello: "Привет, мир! 👋",
       typed: ["Python backend-разработчик", "Специалист по анализу данных", "Backend-ментор", "API-архитектор"],
@@ -140,14 +149,14 @@
       li_lang: "<li>🇬🇧 Английский — средний уровень</li><li>🇺🇿 Узбекский — родной</li>",
       pj_tag: "// проекты", pj_h: "Мои проекты", pj_p: "Избранные проекты, которые я создал или в которых участвовал.",
       pj_pdp: "Образовательная платформа · Адаптивный UI", visit: "Открыть сайт",
-      ct_tag: "// связаться", ct_h: "Отправить сообщение",
-      ct_p: "Заполните форму, и я отвечу как можно скорее.",
+      ct_tag: "// связаться", ct_h: "Давайте работать вместе",
+      ct_p: "Пишите в Telegram — так быстрее всего со мной связаться.",
       ct_phone: "Номер телефона", ct_email: "Email", ct_subject: "Тема", ct_msg: "Сообщение",
       ph_subject: "Проект / сотрудничество / вопрос", ph_msg: "Напишите ваше сообщение...",
       ct_send: "Отправить", ct_sending: "Отправка...",
       ct_ok: "Ваше сообщение отправлено ✅",
       ct_err: "Сообщение не отправлено. Пожалуйста, попробуйте позже.",
-      footer: "Дизайн и разработка: <strong>Shohruh Abdurahmon</strong> · 2025"
+      footer: "Дизайн и разработка: <strong>Shohruh Abdurahmon</strong> · <span class=\"sa-year\">2026</span>"
     }
   };
 
@@ -196,6 +205,7 @@
       b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === current));
     });
 
+    document.querySelectorAll(".sa-year").forEach(function (el) { el.textContent = String(new Date().getFullYear()); });
     restartTyped();
     try { localStorage.setItem(KEY, current); } catch (e) {}
   }

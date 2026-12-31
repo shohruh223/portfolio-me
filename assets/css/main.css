@@ -3886,3 +3886,41 @@ html body #hero.hero::before {
     background: linear-gradient(180deg, rgba(17,15,14,.50) 0%, rgba(17,15,14,.34) 40%, rgba(17,15,14,.80) 100%) !important;
   }
 }
+
+/* Contact: link cards instead of a form */
+#contact .sa-contact-head { max-width: 640px; margin: 0 auto 32px; }
+#contact .sa-contact-head h2 { font-family: var(--heading-font); font-weight: 800; font-size: clamp(26px, 4vw, 38px); margin: 10px 0 8px; color: var(--heading-color); }
+#contact .sa-contact-head p { margin: 0; color: color-mix(in srgb, var(--default-color), transparent 30%); }
+.sa-contact-grid {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;
+  max-width: 980px; margin: 0 auto;
+}
+.sa-contact-card {
+  display: flex; align-items: center; gap: 14px; min-width: 0; padding: 18px 20px; border-radius: 16px;
+  background: var(--surface-color); color: var(--heading-color); text-decoration: none;
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 84%);
+  box-shadow: 0 10px 30px rgba(17, 15, 14, .06); transition: transform .25s, border-color .25s, box-shadow .25s;
+}
+.sa-contact-card:hover { transform: translateY(-3px); border-color: var(--accent-color); color: var(--heading-color); box-shadow: 0 16px 38px rgba(17, 15, 14, .12); }
+.sa-contact-card > i {
+  flex: none; width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; font-size: 20px;
+  color: var(--accent-color); background: color-mix(in srgb, var(--accent-color), transparent 88%);
+}
+.sa-contact-card span { display: flex; flex-direction: column; min-width: 0; }
+.sa-contact-card b { font-weight: 700; font-size: 15px; }
+.sa-contact-card small { font-size: 13px; color: color-mix(in srgb, var(--default-color), transparent 35%); overflow-wrap: anywhere; }
+.sa-contact-card.is-main { background: linear-gradient(135deg, #e6b286, #c3713d); border-color: transparent; color: #1a1412; }
+.sa-contact-card.is-main > i { background: rgba(255, 255, 255, .28); color: #1a1412; }
+.sa-contact-card.is-main small { color: rgba(26, 20, 18, .75); }
+.sa-contact-card:focus-visible { outline: 2px solid var(--accent-color); outline-offset: 3px; }
+html[data-theme="dark"] .sa-contact-card { box-shadow: 0 10px 30px rgba(0, 0, 0, .3); }
+@media (max-width: 991px) { .sa-contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 575px) { .sa-contact-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; } .sa-contact-card { padding: 14px 16px; } }
+
+/* Mobile: hero stats in one even row */
+@media (max-width: 575px) {
+  html body #hero .sa-hero-stats { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 8px !important; width: 100%; }
+  html body #hero .sa-stat-divider { display: none !important; }
+  html body #hero .sa-stat { display: block !important; line-height: 1.1; padding: 10px 12px; border-radius: 12px; background: rgba(17, 15, 14, .45); border: 1px solid rgba(246, 220, 196, .12); }
+  html body #hero .sa-stat-label { display: block; margin-top: 4px; font-size: 10px !important; }
+}
