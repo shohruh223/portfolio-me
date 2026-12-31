@@ -10,6 +10,7 @@
 
   var T = {
     en: {
+      cta_cv: "Download CV",
       li_school: "<li>Teaching Python to students.</li><li>Creating Python learning content as a content maker.</li>",
       theme_toggle: "Dark / light mode",
       page_title: "Shohruh Abdurahmon — Python Backend Developer",
@@ -56,6 +57,7 @@
     },
 
     uz: {
+      cta_cv: "CV yuklab olish",
       li_school: "<li>O‘quvchilarga Python bo‘yicha dars beraman.</li><li>Python bo‘yicha kontent maker sifatida o‘quv materiallari tayyorlayman.</li>",
       theme_toggle: "Tungi / kunduzgi rejim",
       page_title: "Shohruh Abdurahmon — Python backend dasturchi",
@@ -102,6 +104,7 @@
     },
 
     ru: {
+      cta_cv: "Скачать CV",
       li_school: "<li>Преподаю Python студентам.</li><li>Создаю учебный контент по Python как контент-мейкер.</li>",
       theme_toggle: "Тёмная / светлая тема",
       page_title: "Shohruh Abdurahmon — Python backend-разработчик",
